@@ -1,13 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
+    <title>Онлайн тести на кмітливість та логіку</title>
 
-    <h1>Hello, World!</h1>
-    
+    <meta name="description" content="Онлайн тести на кмітливість та логіку.
+    Перевірте свої навички та розвивайте логічне мислення за допомогою наших тестів.">
+
+    <meta name="keywords" content="тести, кмітливість, логіка, онлайн тести,
+    перевірка навичок, розвиток мислення">
+
+</head>
+
+<body>
+    <header>
+        <h1>Онлайн тести на кмітливість та логіку</h1>
+        <h2>Перевірте свої навички та розвивайте логічне мислення</h2>
+    </header>
+
+    <main>
+
+        <section>
+            <div>
+                <p><strong>Питання 1:</strong> Яке число продовжує ряд: 2, 4, 8, 16, ...?</p>
+                <button onclick="toggleAction('answer1')">Показати відповідь</button>
+                <p class="answer" id="answer1" style="display: none;">Відповідь: 32</p>
+            </div>
+
+            <div>
+                <p><strong>Питання 2:</strong> Яке слово не підходить до інших: яблуко, банан, апельсин, стіл?</p>
+                <button onclick="toggleAction('answer2')">Показати відповідь</button>
+                <p class="answer" id="answer2" style="display: none;">Відповідь: стіл</p>
+            </div>
+
+            <div>
+                <p><strong>Питання 3:</strong> Якщо всі коти - тварини, а деякі тварини - собаки, то чи можна сказати,
+                    що всі коти - собаки?</p>
+                <button onclick="toggleAction('answer3')">Показати відповідь</button>
+                <p class="answer" id="answer3" style="display: none;">Відповідь: Ні, не можна.</p>
+            </div>
+
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Онлайн тести на кмітливість та логіку. Всі права захищені.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
 </body>
+
 </html>
