@@ -1,0 +1,148 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap");
+
+:root {
+    --primary: #635bff;
+    --primary-dark: #4a43d4;
+    --background: #f4f7fb;
+    --surface: #ffffff;
+    --text: #1f2937;
+    --muted: #667085;
+    --border: #e6eaf2;
+    --shadow: 0 12px 30px rgba(38, 50, 78, 0.09);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background:
+        radial-gradient(circle at top right, rgba(99, 91, 255, 0.10), transparent 28rem),
+        var(--background);
+    color: var(--text);
+    font-family: "Nunito", "Segoe UI", sans-serif;
+}
+
+header {
+    padding: 52px 24px 44px;
+    text-align: center;
+    background: linear-gradient(135deg, #26243a 0%, #3d3a68 100%);
+    color: #fff;
+}
+
+header h1 {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+}
+
+header h2 {
+    margin: 14px 0 0;
+    color: #dfe2ff;
+    font-size: clamp(1rem, 2.2vw, 1.25rem);
+    font-weight: 600;
+}
+
+main {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 48px 24px 64px;
+    flex: 1;
+}
+
+main section {
+    display: grid;
+    gap: 20px;
+}
+
+main section > div {
+    padding: 26px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+main section p {
+    margin: 0;
+    line-height: 1.65;
+}
+
+main section p strong {
+    color: var(--primary);
+}
+
+button {
+    margin-top: 18px;
+    padding: 11px 18px;
+    border: 0;
+    border-radius: 10px;
+    background: var(--primary);
+    color: #fff;
+    font: 800 0.95rem "Nunito", "Segoe UI", sans-serif;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    background: var(--primary-dark);
+    box-shadow: 0 8px 18px rgba(99, 91, 255, 0.24);
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+button:focus-visible {
+    outline: 3px solid rgba(99, 91, 255, 0.28);
+    outline-offset: 3px;
+}
+
+.answer {
+    margin-top: 16px;
+    padding: 14px 16px;
+    border-left: 4px solid var(--primary);
+    border-radius: 8px;
+    background: #f1f0ff;
+    color: #34304f;
+    font-weight: 700;
+}
+
+footer {
+    padding: 20px 24px;
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.92rem;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 38px 18px 32px;
+    }
+
+    main {
+        padding: 28px 16px 40px;
+    }
+
+    main section > div {
+        padding: 20px;
+        border-radius: 14px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
