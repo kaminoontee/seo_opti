@@ -28,10 +28,10 @@ body {
 }
 
 header {
-    padding: 52px 24px 44px;
-    text-align: center;
+    padding: 28px 24px 22px;
     background: linear-gradient(135deg, #26243a 0%, #3d3a68 100%);
     color: #fff;
+    text-align: center;
 }
 
 header h1 {
@@ -39,6 +39,35 @@ header h1 {
     font-size: clamp(2rem, 5vw, 3.25rem);
     line-height: 1.1;
     letter-spacing: -0.03em;
+}
+
+nav {
+    margin-top: 22px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 9px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.12);
+    transform: translateY(-1px);
 }
 
 header h2 {
@@ -76,6 +105,60 @@ main section p {
 
 main section p strong {
     color: var(--primary);
+}
+
+main:has(article) {
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+article h3 {
+    margin: 0;
+    padding: 22px 22px 14px;
+    color: var(--text);
+    font-size: 1.35rem;
+}
+
+article img {
+    width: calc(100% - 44px);
+    height: 300px;
+    margin: 0 22px;
+    border-radius: 12px;
+    object-fit: cover;
+    background: #e9edf5;
+}
+
+article p {
+    margin: 0;
+    padding: 0 22px;
+    line-height: 1.65;
+}
+
+article p:nth-of-type(1) {
+    margin-top: 16px;
+    color: var(--primary);
+    font-size: 0.88rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+article p:nth-of-type(2) {
+    padding-top: 10px;
+    padding-bottom: 22px;
+    color: var(--muted);
 }
 
 button {
@@ -133,13 +216,25 @@ footer p {
         padding: 38px 18px 32px;
     }
 
+    nav ul {
+        flex-wrap: wrap;
+    }
+
     main {
         padding: 28px 16px 40px;
+    }
+
+    main:has(article) {
+        grid-template-columns: 1fr;
     }
 
     main section > div {
         padding: 20px;
         border-radius: 14px;
+    }
+
+    article img {
+        height: 260px;
     }
 
     button {
