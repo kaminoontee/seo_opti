@@ -6,3 +6,10 @@ function toggleAction(answerId) {
         answer.style.display = 'none';
     }
 }
+
+function sharePage() {
+    navigator.share({
+        title: document.title,
+        url: window.location.href
+    }).catch((error) => console.error('Помилка при спробі поділитися:', error));
+}
