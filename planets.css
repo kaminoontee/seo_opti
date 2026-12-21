@@ -1,0 +1,82 @@
+.planets-table {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.planets-table table {
+    width: 100%;
+    min-width: 780px;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background: var(--surface);
+}
+
+.planets-table th,
+.planets-table td {
+    padding: 14px 12px;
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    text-align: center;
+    vertical-align: middle;
+    line-height: 1.35;
+}
+
+.planets-table th:last-child,
+.planets-table td:last-child {
+    border-right: 0;
+}
+
+.planets-table tr:last-child td {
+    border-bottom: 0;
+}
+
+.planets-table th {
+    background: #eeefff;
+    color: #34304f;
+    font-weight: 800;
+}
+
+.planets-table th:nth-child(1),
+.planets-table td:nth-child(1) {
+    width: 14%;
+}
+
+.planets-table th:nth-child(2),
+.planets-table td:nth-child(2) {
+    width: 16%;
+}
+
+.planets-table th:nth-child(3),
+.planets-table td:nth-child(3) {
+    width: 15%;
+}
+
+.planets-table th:nth-child(4),
+.planets-table td:nth-child(4) {
+    width: 18%;
+}
+
+.planets-table th:nth-child(5),
+.planets-table td:nth-child(5) {
+    width: 37%;
+}
+
+.planets-table td:last-child {
+    text-align: left;
+}
+
+.planets-table tr:nth-child(even) td {
+    background: #fafbfe;
+}
+
+.planets-table img {
+    width: 78px;
+    max-width: 100%;
+    height: 78px;
+    border-radius: 10px;
+    object-fit: cover;
+}
