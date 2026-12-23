@@ -47,6 +47,10 @@ header {
     margin-top: 20px;
 }
 
+#main-content {
+    margin-top: 40px;
+}
+
 header h1 {
     margin: 0;
     font-size: clamp(2rem, 5vw, 3.25rem);

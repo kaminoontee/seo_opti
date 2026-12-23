@@ -1,0 +1,121 @@
+.tickets-page #main-content.tickets-main {
+    max-width: 820px;
+    display: grid;
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.tickets-page .tickets-main section {
+    display: block;
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.tickets-page .tickets-main section h2 {
+    margin: 0 0 18px;
+    color: var(--text);
+    font-size: 1.55rem;
+}
+
+.tickets-page #about-event p {
+    margin: 0 0 12px;
+}
+
+.tickets-page #about-event .event-detail {
+    display: inline-block;
+    margin: 8px 16px 0 0;
+    padding: 8px 12px;
+    border-radius: 9px;
+    background: #f5f5ff;
+}
+
+.tickets-page #ticket-form {
+    display: grid;
+    grid-template-columns: minmax(150px, 0.7fr) minmax(0, 1.3fr);
+    align-items: center;
+    gap: 14px 18px;
+}
+
+.tickets-page #ticket-form label {
+    color: #34304f;
+    font-weight: 800;
+}
+
+.tickets-page #ticket-form input,
+.tickets-page #ticket-form select {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #d9deea;
+    border-radius: 9px;
+    background: #fff;
+    color: var(--text);
+    font: inherit;
+}
+
+.tickets-page #ticket-form input:focus,
+.tickets-page #ticket-form select:focus {
+    border-color: var(--primary);
+    outline: 3px solid rgba(99, 91, 255, 0.16);
+}
+
+.tickets-page #ticket-form button {
+    grid-column: 2;
+    justify-self: start;
+    margin-top: 6px;
+}
+
+.tickets-page #confirmation-message {
+    margin-top: 18px;
+    padding: 14px 16px;
+    border-left: 4px solid var(--primary);
+    border-radius: 8px;
+    background: #f1f0ff;
+}
+
+.tickets-page #contact address {
+    font-style: normal;
+}
+
+.tickets-page #contact address p {
+    margin-top: 8px;
+}
+
+.tickets-page #contact a {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    .tickets-page #main-content.tickets-main {
+        gap: 18px;
+        margin-top: 28px;
+    }
+
+    .tickets-page .tickets-main section {
+        padding: 20px;
+        border-radius: 14px;
+    }
+
+    .tickets-page #ticket-form {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .tickets-page #ticket-form label:not(:first-of-type) {
+        margin-top: 8px;
+    }
+
+    .tickets-page #ticket-form button {
+        grid-column: 1;
+        width: 100%;
+        margin-top: 12px;
+    }
+
+    .tickets-page #about-event .event-detail {
+        display: block;
+        margin-right: 0;
+    }
+}
